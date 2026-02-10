@@ -1,0 +1,2 @@
+PyPDF2 lê o pdf
+pyttsx3 fala o texto
